@@ -1,0 +1,12 @@
+# Dependências
+node_modules/
+
+# Sessão do WhatsApp (Contém seu login, NÃO envie ao GitHub)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Logs e arquivos de sistema
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
